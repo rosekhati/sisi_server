@@ -20,16 +20,16 @@ http://localhost:8000
 ## Screenshot
 
 ### WordPress Instal
-![WordPress](screenshots/instal_wordpres.png)
+![WordPress](screenshots/instal_wordpres.jpeg)
 
 ### WordPress Dashboard
-![WordPress](screenshots/dashboard.png)
+![WordPress](screenshots/dashboard.jpeg)
 
 ### Docker Containers
-![Docker](screenshots/docker_ps.png)
+![Docker](screenshots/docker_ps.jpeg)
 
 ### Redis Test
-![Redis](screenshots/redis.png)
+![Redis](screenshots/redis.jpeg)
 
 ---
 
